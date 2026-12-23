@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Daily work memo",
+    "description": "Adds a Work memo entry to the left navigation. Open it to add, check off, and edit tasks or write notes for any local calendar day. Records are saved in DSH's local storage on this device; there are no reminders, sync, or agent tools."
+  }
+}

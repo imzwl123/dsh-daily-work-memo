@@ -1,0 +1,4 @@
+- insert:
+    - id: daily-work-memo
+      name: '@local/dsh-daily-work-memo'
+      config: {}
